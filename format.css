@@ -1,6 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');body {
-
-    body {
+ body {
     background-color: #40080e;
     color: #f2dfbc;
     font-family: 'Kaushan Script', cursive;
@@ -55,6 +53,22 @@ body > img {
 
 .choices img {
     width: 220px;
+}
+
+body {
+    font-family: "Papyrus", fantasy;
+}
+
+h1, h2, h3 {
+    font-family: "Herculanum", fantasy;
+}
+
+a {
+    font-family: "Herculanum", fantasy;
+}
+
+p {
+    font-family: "Papyrus", fantasy;
 }
 
 .choices p {
