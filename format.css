@@ -55,3 +55,25 @@ body > img {
     width: 220px;
 }
 
+.decision {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.decision a {
+    display: block;
+    border: 2px solid #c49a60;
+    padding: 20px;
+    width: 250px;
+    font-size: 25px;
+    text-align: center;
+    color: #f5dfb5;
+    text-decoration: none;
+}
+
+.decision a: hover {
+    background-color: #a02020;
+    color: white;
+}
