@@ -1,22 +1,22 @@
  body {
     background-color: #40080e;
     color: #f2dfbc;
-    font-family: 'Kaushan Script', cursive;
+    font-family: 'VT323 cursive;
     text-align: center;
 }
 
 h1 {
-    font-size: 60px;
+    font-size: px;
     color: #e8bd79;
 }
 
 h2 {
-    font-size: 30px;
+    font-size: 70px;
 }
 
 p {
-    font-size: 20px;
-    line-height: 1.5;
+    font-size: 70px;
+    line-height: 2.5;
 }
 
 img {
