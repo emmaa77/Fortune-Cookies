@@ -55,23 +55,3 @@ body > img {
     width: 220px;
 }
 
-body {
-    font-family: "Papyrus", fantasy;
-}
-
-h1, h2, h3 {
-    font-family: "Herculanum", fantasy;
-}
-
-a {
-    font-family: "Herculanum", fantasy;
-}
-
-p {
-    font-family: "Papyrus", fantasy;
-}
-
-.choices p {
-    font-size: 25px;
-    margin-top: 5px;
-}
