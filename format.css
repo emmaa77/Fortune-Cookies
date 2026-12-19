@@ -45,3 +45,7 @@ h2 {
     margin: 30px auto;
     font-size: 26px;
 }
+body > img {
+    width: 4000px;
+    max-width: 90%;
+}
