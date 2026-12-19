@@ -1,26 +1,47 @@
-@import url('https://fonts.googleapis.com/css2?family=Reggae+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Reggae+One&family=Yuji+Boku&display=swap');
 
 body {
     background-color: #e60012;
-    color: gold;
+    color: #ffe4a3;
     text-align: center;
-    font-family: 'Special Elite', cursive;
+    font-family: 'Yuji Boku', serif;
 }
 
 h1 {
     font-family: 'Reggae One', cursive;
-    font-size: 80px;
-    margin-top: 60px;
+    font-size: 55px;
+    margin-top: 50px;
+    color: gold;
 }
 
 p {
-    font-size: 25px;
+    font-size: 22px;
+}
+
+h2 {
+    background-color: #fff1d0;
+    color: black;
+    padding: 15px;
+    width: 60%;
+    margin: 20px auto;
+    font-size: 24px;
+}
+
+img {
+    width: 180px;
+    max-width: 26%;
+    margin: 10px;
+    border: 3px solid #ffe4a3;
+}
+
+img:hover {
+    opacity: 0.8;
 }
 
 a {
     font-family: 'Reggae One', cursive;
     color: gold;
-    font-size: 24px;
+    font-size: 20px;
     text-decoration: none;
 }
 
@@ -28,24 +49,7 @@ a:hover {
     color: white;
 }
 
-img {
-    width: 200px;
-    margin: 20px;
-}
-
-img:hover {
-    opacity: 0.7;
-}
- 
-h2 {
-    background-color: #fff1d0;
-    color: black;
-    padding: 20px;
-    width: 60%;
-    margin: 30px auto;
-    font-size: 26px;
-}
 body > img {
-    width: 4000px;
-    max-width: 90%;
+    width: 280px;
+    max-width: 85%;
 }
