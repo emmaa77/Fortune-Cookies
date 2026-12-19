@@ -2,7 +2,55 @@
 <html>
 <head>
     <title>The Last Fortune</title>
-    <link rel="stylesheet" href="format.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        body {
+            background-color: #50090e;
+            color: #f5dfb5;
+            text-align: center;
+            font-family: VT232;
+        }
+
+        h1 {
+            font-size: 65px;
+            margin-top: 60px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        .choices {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .choices a {
+            width: 28%;
+            max-width: 280px;
+            color: #f5dfb5;
+            text-decoration: none;
+        }
+
+        .choices img {
+            width: 100%;
+            border: 2px solid #c49a60;
+        }
+
+        .choices p {
+            font-size: 26px;
+            margin-top: 10px;
+        }
+
+        a:hover {
+            color: white;
+            opacity: 0.8;
+        }
+    </style>
 </head>
 
 <body>
@@ -10,26 +58,27 @@
     <h1>The Last Fortune</h1>
 
     <p>Not every fortune is meant to be opened, but life isn't meant to be left untouched.</p>
+
     <p>Choose carefully.</p>
 
     <div class="choices">
 
-    <a href="pg01.html">
-        <img src="cookie1.png" alt="Adventure">
-        <p>Adventure</p>
-    </a>
+        <a href="pg01.html">
+            <img src="cookie1.png" alt="Adventure">
+            <p>Adventure</p>
+        </a>
 
-    <a href="pg02.html">
-        <img src="cookie2.png" alt="Success">
-        <p>Success</p>
-    </a>
+        <a href="pg02.html">
+            <img src="cookie2.png" alt="Success">
+            <p>Success</p>
+        </a>
 
-    <a href="pg03.html">
-        <img src="cookie3.png" alt="The Unknown">
-        <p>The Unknown</p>
-    </a>
+        <a href="pg03.html">
+            <img src="cookie3.png" alt="The Unknown">
+            <p>The Unknown</p>
+        </a>
 
-</div>
+    </div>
 
 </body>
 </html>
