@@ -1,5 +1,10 @@
  body {
-    background-color: #40080e;
+    background-color: #080808;
+background-image: url("background.webp");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed;
     color: #f2dfbc;
     font-family: 'Kaushan Script', cursive;
     text-align: center;
