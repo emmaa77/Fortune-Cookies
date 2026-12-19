@@ -45,3 +45,19 @@ body > img {
     width: 280px;
     max-width: 85%;
 }
+
+
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.choices img {
+    width: 220px;
+}
+
+.choices p {
+    font-size: 25px;
+    margin-top: 5px;
+}
