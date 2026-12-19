@@ -1,52 +1,44 @@
-@import url('https://fonts.googleapis.com/css2?family=Reggae+One&family=Yuji+Boku&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');body {
 
-body {
-    background-color: #e60012;
-    color: #ffe4a3;
+    body {
+    background-color: #40080e;
+    color: #f2dfbc;
+    font-family: 'Kaushan Script', cursive;
     text-align: center;
-    font-family: 'Yuji Boku', serif;
 }
 
 h1 {
-    font-family: 'Reggae One', cursive;
-    font-size: 55px;
-    margin-top: 50px;
-    color: gold;
-}
-
-p {
-    font-size: 22px;
+    font-size: 60px;
+    color: #e8bd79;
 }
 
 h2 {
-    background-color: #fff1d0;
-    color: black;
-    padding: 15px;
-    width: 60%;
-    margin: 20px auto;
-    font-size: 24px;
+    font-size: 30px;
+}
+
+p {
+    font-size: 20px;
+    line-height: 1.5;
 }
 
 img {
-    width: 180px;
-    max-width: 26%;
+    width: 230px;
+    border: 2px solid #b88a50;
     margin: 10px;
-    border: 3px solid #ffe4a3;
-}
-
-img:hover {
-    opacity: 0.8;
 }
 
 a {
-    font-family: 'Reggae One', cursive;
-    color: gold;
-    font-size: 20px;
+    color: #e8bd79;
     text-decoration: none;
 }
 
 a:hover {
     color: white;
+}
+
+img:hover {
+    opacity: 0.8;
+}
 }
 
 body > img {
